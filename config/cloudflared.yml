@@ -1,0 +1,9 @@
+tunnel: b2b149a6-5f06-47fa-b017-75f72639c21c
+credentials-file: /home/aril/.cloudflared/b2b149a6-5f06-47fa-b017-75f72639c21c.json
+
+ingress:
+  - hostname: 33.syahril.site
+    service: http://localhost:3344
+  - hostname: pg.syahril.site
+    service: http://localhost:8081
+  - service: http_status:404
